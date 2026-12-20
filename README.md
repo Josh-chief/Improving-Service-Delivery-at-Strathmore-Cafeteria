@@ -25,3 +25,7 @@ Joshua Mugo Ngumi revised the report in 2026 using Claude (Anthropic), which als
 ## About this copy
 
 Student numbers, signed test forms, project photographs and four third-party images were left out of this public copy.
+
+## Copyright
+
+© 2023–2026 Fareed Matovu Kimuli, Joshua Mugo Ngumi and Given Kaseba Ngandu. All rights reserved. You may read and cite this report. Please ask the authors before reusing it in any other way.
